@@ -61,7 +61,7 @@ button,input{font:inherit;color:inherit}
 #gamefr{position:fixed;inset:0;width:100%;height:100%;border:0;z-index:20;background:var(--vellum)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
-<script src="save-core.js?v=8"></script>
+<script src="save-core.js?v=9"></script>
 <script src="sfx.js"></script>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-orn" viewBox="0 0 300 22">
@@ -93,7 +93,7 @@ button,input{font:inherit;color:inherit}
   <button class="storybtn" id="story" type="button">故事序章</button>
   <p class="pnote" id="pnote">公開版・不用登入，進度存在這支手機</p>
 </div>
-<script src="sound.js?v=8"></script>   
-<script src="start.js?v=8"></script>   
-<script>const $=s=>document.querySelector(s);if(window.Sfx){Sfx.auto(".enter","tap");Sfx.auto(".storybtn","nav")}$("#story").onclick=()=>OLMSound.play();$("#enter").onclick=()=>OLMStart(()=>{OLMSound.unlock();$("#enter").hidden=$("#story").hidden=$("#pnote").hidden=$("#st-again").hidden=true;$("#welcome").hidden=false;setTimeout(()=>{const f=$("#gamefr");f.src="game-test.html?n="+encodeURIComponent("冒險家")+"&b=8";f.hidden=false;$("#app").style.visibility="hidden"},900)});</script>
+<script src="sound.js?v=9"></script>   
+<script src="start.js?v=9"></script>   
+<script>const $=s=>document.querySelector(s);if(window.Sfx){Sfx.auto(".enter","tap");Sfx.auto(".storybtn","nav")}$("#story").onclick=()=>OLMSound.play();$("#enter").onclick=()=>OLMStart(()=>{OLMSound.unlock();$("#enter").hidden=$("#story").hidden=$("#pnote").hidden=$("#st-again").hidden=true;$("#welcome").hidden=false;setTimeout(()=>{const f=$("#gamefr");f.src="game-test.html?n="+encodeURIComponent("冒險家")+"&b=9";f.hidden=false;$("#app").style.visibility="hidden"},900)});</script>
 </body></html>

@@ -1,0 +1,15 @@
+
+html.ty{--t1:400 26px/1.3 Iansui,'Noto Sans TC',system-ui,sans-serif;--t2:400 22px/1.3 Iansui,'Noto Sans TC',system-ui,sans-serif;--t3:700 17px/1.4 'Noto Sans TC',system-ui,'PingFang TC',sans-serif;--t4:500 15px/1.5 'Noto Sans TC',system-ui,'PingFang TC',sans-serif}
+html.ty h1,html.ty #map-h,html.ty #wk-h,html.ty .p2 #pageTitle{font:var(--t1)!important;color:var(--ink)!important}
+html.ty .sec-head h2:not(#map-h):not(#wk-h),html.ty .oc-top h2,html.ty #site h2,html.ty #less h2,html.ty .main,html.ty .oc-b.go,html.ty .p2go .btn{font:var(--t2)!important;color:var(--ink)!important}
+html.ty .oc-b.go{color:var(--green-fg)!important}
+html.ty .now p,html.ty .todo span:not(.vh),html.ty .less b,html.ty .songs .song .n,html.ty .songs .ver,html.ty .songs .ver b,html.ty .catsel,html.ty #uname,html.ty #road-go b,html.ty #wk-tasks .nm,html.ty #day-go b,html.ty #more-play button,html.ty .quick button,html.ty #p2elf b,html.ty .p2pace button,html.ty #p2now b,html.ty #p2set summary,html.ty #p2more summary,html.ty #p2test .btn,html.ty #p2test span,html.ty #nlBtn,html.ty #ocBtn{font:var(--t3)!important}
+html.ty #more-play button{line-height:46px!important}
+html.ty .now small,html.ty .todo small,html.ty .songs .n small,html.ty #map-k,html.ty #p2vh span,html.ty #site h2 small,html.ty .lb,html.ty .soonl,html.ty .mapgo button,html.ty .oc-how,html.ty .songs .ver small,html.ty .hello small,html.ty #road-go span,html.ty #day-wk,html.ty #wk-tasks .sub,html.ty #wk-tasks .pg,html.ty #day-go small,html.ty .legend,html.ty .legend span,html.ty .quick button small,html.ty #jar-hint,html.ty #p2elf small,html.ty #p2hint,html.ty .p2pace small,html.ty #setBox label,html.ty #p2set label{font:var(--t4)!important;color:var(--ink-2)!important}
+html.ty #wk-tasks .nx .sub,html.ty #wk-tasks .nx .pg,html.ty #day-go small,html.ty .p2pace [aria-pressed=true] small{color:var(--green-fg)!important}
+html.ty .nl h2,html.ty .nl .g,html.ty #resCard h2,html.ty #dayNext,html.ty .tres .md b,html.ty .tres .hd2{font:var(--t2)!important}
+html.ty .oc-b:not(.go),html.ty .oc-b:not(.go)>span:not([style]),html.ty .oc-box select,html.ty .oc-box label.ck,html.ty .oc-box p[style*="font-weight"],html.ty #p2mic,html.ty .nl .t,html.ty .tr-t p,html.ty .elf-b p,html.ty .tr-n,html.ty #verdict,html.ty #fixHead,html.ty #resCard .btn.alt,html.ty #errList li b,html.ty .tres p:not(.lb):not(.vs),html.ty .tres li,html.ty #vTest .sub,html.ty .two2 button{font:var(--t3)!important}
+html.ty .oc-box p:not([style*="font-weight"]):not(.jp):not(#p2mic),html.ty .oc-b span[style*="font-size"],html.ty .tr-s,html.ty .nl .s,html.ty .nl .t small,html.ty #fixHow,html.ty #resCard .sum span,html.ty #offTxt,html.ty #errList li,html.ty .tres .lb,html.ty .tres .vs,html.ty #tsee p:not(.lb){font:var(--t4)!important;color:var(--ink-2)!important}
+html.ty #errList .tag,html.ty .nl .bar b{font-size:13px!important;font-weight:700!important}
+html.ty #errList li b{color:var(--ink)!important}
+html.ty .oc-x{font-family:'Noto Sans TC',system-ui,sans-serif;font-weight:500}
